@@ -1,6 +1,6 @@
 {
-  "dataset_id": "orbitalwiki-events-2026-11-28",
-  "retrieved_at": "2026-11-28T07:30:44+00:00",
+  "dataset_id": "orbitalwiki-events-2026-11-29",
+  "retrieved_at": "2026-11-29T07:30:08+00:00",
   "source": {
     "name": "OrbitalWiki public read-only API",
     "url": "https://www.orbitalwiki.com/api/v1/events",
@@ -9,10 +9,28 @@
   "record_type": "catalogue change events; not conjunction warnings or manoeuvre records",
   "payload": {
     "object": "list",
-    "generated_at": "2026-11-28T07:30:46.480Z",
+    "generated_at": "2026-11-29T07:30:09.221Z",
     "count": 100,
     "note": "New catalogued objects, recorded reentries and significant orbit changes. Published within a day of the catalog updating, never in real time. Poll with ?since=<ISO 8601 timestamp>, exclusive, and ?limit=1-500; meta.latest_detected_at is the cursor to send back. History is not paginated: only the newest entries in the change log are reachable, so a consumer that stops polling cannot recover the gap.",
     "data": [
+      {
+        "id": "d10b2c73-4cc5-4e45-9c9c-934482f63160",
+        "type": "object_added",
+        "noradId": "101517",
+        "title": "New object catalogued: STRIX-13",
+        "detail": "First appeared in the catalog as STRIX-13.",
+        "detectedAt": "2026-11-28T14:48:22.430777+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101517"
+      },
+      {
+        "id": "2caacc89-1801-447b-96bc-d3f8c9e34ab9",
+        "type": "object_added",
+        "noradId": "101520",
+        "title": "New object catalogued: YAOGAN-50 04",
+        "detail": "First appeared in the catalog as YAOGAN-50 04.",
+        "detectedAt": "2026-11-28T14:48:22.430777+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101520"
+      },
       {
         "id": "1e51f59c-b296-4f43-835e-270bd2f03dad",
         "type": "object_added",
@@ -894,31 +912,13 @@
         "detail": "First appeared in the catalog as 2026-257F.",
         "detectedAt": "2026-11-15T13:13:48.966296+00:00",
         "url": "https://www.orbitalwiki.com/satellites/101393"
-      },
-      {
-        "id": "a7f12b49-94ec-4372-b1eb-559dc8aac5a4",
-        "type": "object_added",
-        "noradId": "101394",
-        "title": "New object catalogued: 2026-257G",
-        "detail": "First appeared in the catalog as 2026-257G.",
-        "detectedAt": "2026-11-15T13:13:48.966296+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101394"
-      },
-      {
-        "id": "e64d865f-1c00-43c2-916e-9800d25781f6",
-        "type": "object_added",
-        "noradId": "101395",
-        "title": "New object catalogued: 2026-257H",
-        "detail": "First appeared in the catalog as 2026-257H.",
-        "detectedAt": "2026-11-15T13:13:48.966296+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101395"
       }
     ],
     "meta": {
       "limit": 100,
       "since": null,
-      "latest_detected_at": "2026-11-27T15:53:38.620464+00:00",
-      "next": "https://www.orbitalwiki.com/api/v1/events?since=2026-11-27T15%3A53%3A38.620464%2B00%3A00",
+      "latest_detected_at": "2026-11-28T14:48:22.430777+00:00",
+      "next": "https://www.orbitalwiki.com/api/v1/events?since=2026-11-28T14%3A48%3A22.430777%2B00%3A00",
       "sources": [
         "celestrak-omm"
       ],
