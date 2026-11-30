@@ -2,18 +2,18 @@
   "schema_version": 1,
   "source": "CelesTrak GP/OMM ACTIVE group",
   "source_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=ACTIVE&FORMAT=JSON",
-  "retrieved_at_utc": "2026-11-29T07:30:07.477451Z",
+  "retrieved_at_utc": "2026-11-30T07:53:08.185876Z",
   "source_epoch_min_utc": "2026-11-02T06:44:40.507296Z",
-  "source_epoch_max_utc": "2026-11-29T07:58:22.550016Z",
-  "raw_source_epoch_max_utc": "2026-11-29T07:58:22.550016Z",
+  "source_epoch_max_utc": "2026-11-30T04:02:33.229824Z",
+  "raw_source_epoch_max_utc": "2026-12-01T23:31:21.384768Z",
   "scope": "Records returned by the CelesTrak ACTIVE group that pass the source-epoch quality gate; not a complete global catalogue.",
-  "raw_record_count": 16929,
-  "record_count": 16929,
-  "classified_count": 16929,
+  "raw_record_count": 16925,
+  "record_count": 16923,
+  "classified_count": 16923,
   "quality": {
     "future_epoch_tolerance_hours": 6,
     "stale_epoch_threshold_days": 30,
-    "excluded_future_epoch_count": 0,
+    "excluded_future_epoch_count": 2,
     "missing_or_invalid_epoch_count": 0,
     "stale_epoch_count": 0,
     "epoch_gate": "Records with no parseable EPOCH or an EPOCH more than 6 hours after retrieval are excluded from the distribution."
@@ -27,10 +27,10 @@
     "unclassified": "required or physically plausible orbital elements unavailable"
   },
   "counts": {
-    "leo": 16131,
+    "leo": 16127,
     "meo": 176,
     "geo_like": 576,
-    "heo_or_crossing": 46,
+    "heo_or_crossing": 44,
     "above_geo": 0,
     "unclassified": 0
   },
