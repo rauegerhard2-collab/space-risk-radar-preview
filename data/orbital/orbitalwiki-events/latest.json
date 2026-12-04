@@ -1,6 +1,6 @@
 {
-  "dataset_id": "orbitalwiki-events-2026-12-03",
-  "retrieved_at": "2026-12-03T08:52:07+00:00",
+  "dataset_id": "orbitalwiki-events-2026-12-04",
+  "retrieved_at": "2026-12-04T14:54:50+00:00",
   "source": {
     "name": "OrbitalWiki public read-only API",
     "url": "https://www.orbitalwiki.com/api/v1/events",
@@ -9,10 +9,91 @@
   "record_type": "catalogue change events; not conjunction warnings or manoeuvre records",
   "payload": {
     "object": "list",
-    "generated_at": "2026-12-03T08:52:08.690Z",
+    "generated_at": "2026-12-04T14:54:52.933Z",
     "count": 100,
     "note": "New catalogued objects, recorded reentries and significant orbit changes. Published within a day of the catalog updating, never in real time. Poll with ?since=<ISO 8601 timestamp>, exclusive, and ?limit=1-500; meta.latest_detected_at is the cursor to send back. History is not paginated: only the newest entries in the change log are reachable, so a consumer that stops polling cannot recover the gap.",
     "data": [
+      {
+        "id": "068f51f0-4098-482c-8c74-8cd4f1ca68f3",
+        "type": "orbit_changed",
+        "noradId": "37849",
+        "title": "Orbit changed: NORAD 37849",
+        "detail": "Orbit and period moved from SSO / 101.4 min to SSO / 99.3 min.",
+        "detectedAt": "2026-12-04T08:59:30.730737+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/37849"
+      },
+      {
+        "id": "88c65f28-d01d-4184-99a5-3a361f808e0d",
+        "type": "orbit_changed",
+        "noradId": "101138",
+        "title": "Orbit changed: NORAD 101138",
+        "detail": "Orbit and period moved from LEO / 96.5 min to VLEO / 93.7 min.",
+        "detectedAt": "2026-12-04T08:59:30.730737+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101138"
+      },
+      {
+        "id": "8c242d3a-b67f-4de2-a79f-3eeaf4fca223",
+        "type": "object_added",
+        "noradId": "101555",
+        "title": "New object catalogued: ISS OBJECT YR",
+        "detail": "First appeared in the catalog as ISS OBJECT YR.",
+        "detectedAt": "2026-12-04T08:59:30.730737+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101555"
+      },
+      {
+        "id": "1fba3ce7-e35d-4413-a5c0-1d36352ab27a",
+        "type": "object_added",
+        "noradId": "101556",
+        "title": "New object catalogued: ISS OBJECT YS",
+        "detail": "First appeared in the catalog as ISS OBJECT YS.",
+        "detectedAt": "2026-12-04T08:59:30.730737+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101556"
+      },
+      {
+        "id": "f6cf595a-7330-476d-a394-e54c4e867284",
+        "type": "object_added",
+        "noradId": "101575",
+        "title": "New object catalogued: SZ-23 MODULE",
+        "detail": "First appeared in the catalog as SZ-23 MODULE.",
+        "detectedAt": "2026-12-04T08:59:30.730737+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101575"
+      },
+      {
+        "id": "b8260456-89e2-4536-85a6-37d9c71fe034",
+        "type": "object_added",
+        "noradId": "101576",
+        "title": "New object catalogued: TRANSPORTER-18 OBJECT DF",
+        "detail": "First appeared in the catalog as TRANSPORTER-18 OBJECT DF.",
+        "detectedAt": "2026-12-04T08:59:30.730737+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101576"
+      },
+      {
+        "id": "9857d3b2-952c-48ea-9e04-c20d1c98b569",
+        "type": "object_added",
+        "noradId": "101551",
+        "title": "New object catalogued: TIANGANG-01 OBJECT A",
+        "detail": "First appeared in the catalog as TIANGANG-01 OBJECT A.",
+        "detectedAt": "2026-12-03T15:05:22.61683+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101551"
+      },
+      {
+        "id": "9bf6155b-4e03-4253-b0c1-a510a4169fef",
+        "type": "object_added",
+        "noradId": "101552",
+        "title": "New object catalogued: TIANGANG-01 OBJECT B",
+        "detail": "First appeared in the catalog as TIANGANG-01 OBJECT B.",
+        "detectedAt": "2026-12-03T15:05:22.61683+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101552"
+      },
+      {
+        "id": "337ad958-8c38-495d-8ad7-2eb9966ce887",
+        "type": "object_added",
+        "noradId": "101557",
+        "title": "New object catalogued: HAIDIAN-1",
+        "detail": "First appeared in the catalog as HAIDIAN-1.",
+        "detectedAt": "2026-12-03T15:05:22.61683+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101557"
+      },
       {
         "id": "839f8b30-a02b-48b3-ae63-667406bfcff5",
         "type": "orbit_changed",
@@ -831,94 +912,13 @@
         "detail": "First appeared in the catalog as STARLINK-40108.",
         "detectedAt": "2026-11-18T14:52:21.687732+00:00",
         "url": "https://www.orbitalwiki.com/satellites/101377"
-      },
-      {
-        "id": "37618a1c-f145-4a28-af46-6c3c2d831668",
-        "type": "object_added",
-        "noradId": "101378",
-        "title": "New object catalogued: STARLINK-40133",
-        "detail": "First appeared in the catalog as STARLINK-40133.",
-        "detectedAt": "2026-11-18T14:52:21.687732+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101378"
-      },
-      {
-        "id": "2e166995-0c90-4419-9aac-3074b818388b",
-        "type": "object_added",
-        "noradId": "101379",
-        "title": "New object catalogued: STARLINK-40132",
-        "detail": "First appeared in the catalog as STARLINK-40132.",
-        "detectedAt": "2026-11-18T14:52:21.687732+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101379"
-      },
-      {
-        "id": "ba04f8f0-749b-4186-9821-4dca4c523ed0",
-        "type": "object_added",
-        "noradId": "101380",
-        "title": "New object catalogued: STARLINK-40129",
-        "detail": "First appeared in the catalog as STARLINK-40129.",
-        "detectedAt": "2026-11-18T14:52:21.687732+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101380"
-      },
-      {
-        "id": "002e176f-46ca-4ed3-9e74-e45b746765d3",
-        "type": "object_added",
-        "noradId": "101381",
-        "title": "New object catalogued: STARLINK-40128",
-        "detail": "First appeared in the catalog as STARLINK-40128.",
-        "detectedAt": "2026-11-18T14:52:21.687732+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101381"
-      },
-      {
-        "id": "f45e50d9-03b5-44e9-bd7e-371df540df64",
-        "type": "object_added",
-        "noradId": "101382",
-        "title": "New object catalogued: STARLINK-40131",
-        "detail": "First appeared in the catalog as STARLINK-40131.",
-        "detectedAt": "2026-11-18T14:52:21.687732+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101382"
-      },
-      {
-        "id": "865dc23e-fc32-4e43-88e3-8144e6e90f07",
-        "type": "object_added",
-        "noradId": "101383",
-        "title": "New object catalogued: STARLINK-40125",
-        "detail": "First appeared in the catalog as STARLINK-40125.",
-        "detectedAt": "2026-11-18T14:52:21.687732+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101383"
-      },
-      {
-        "id": "62899063-c6a9-46bb-bb4e-71d3f655a871",
-        "type": "object_added",
-        "noradId": "101331",
-        "title": "New object catalogued: TANLUOZHE-1 OBJECT B",
-        "detail": "First appeared in the catalog as TANLUOZHE-1 OBJECT B.",
-        "detectedAt": "2026-11-18T00:16:44.085513+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101331"
-      },
-      {
-        "id": "c1205a70-913e-44d2-b9ef-2b4f58e35982",
-        "type": "object_added",
-        "noradId": "101332",
-        "title": "New object catalogued: TANLUOZHE-1 OBJECT C",
-        "detail": "First appeared in the catalog as TANLUOZHE-1 OBJECT C.",
-        "detectedAt": "2026-11-18T00:16:44.085513+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101332"
-      },
-      {
-        "id": "f35ce82e-e9f1-46f0-86f2-1671ba59c7de",
-        "type": "orbit_changed",
-        "noradId": "100884",
-        "title": "Orbit changed: NORAD 100884",
-        "detail": "Orbit and period moved from SSO / 94.9 min to SSO / 96.9 min.",
-        "detectedAt": "2026-11-17T15:15:23.394746+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/100884"
       }
     ],
     "meta": {
       "limit": 100,
       "since": null,
-      "latest_detected_at": "2026-12-02T09:50:31.261388+00:00",
-      "next": "https://www.orbitalwiki.com/api/v1/events?since=2026-12-02T09%3A50%3A31.261388%2B00%3A00",
+      "latest_detected_at": "2026-12-04T08:59:30.730737+00:00",
+      "next": "https://www.orbitalwiki.com/api/v1/events?since=2026-12-04T08%3A59%3A30.730737%2B00%3A00",
       "sources": [
         "celestrak-omm"
       ],
