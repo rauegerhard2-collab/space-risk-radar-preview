@@ -1,6 +1,6 @@
 {
-  "dataset_id": "orbitalwiki-events-2026-12-04",
-  "retrieved_at": "2026-12-04T14:54:50+00:00",
+  "dataset_id": "orbitalwiki-events-2026-12-05",
+  "retrieved_at": "2026-12-05T15:40:56+00:00",
   "source": {
     "name": "OrbitalWiki public read-only API",
     "url": "https://www.orbitalwiki.com/api/v1/events",
@@ -9,10 +9,28 @@
   "record_type": "catalogue change events; not conjunction warnings or manoeuvre records",
   "payload": {
     "object": "list",
-    "generated_at": "2026-12-04T14:54:52.933Z",
+    "generated_at": "2026-12-05T15:40:56.734Z",
     "count": 100,
     "note": "New catalogued objects, recorded reentries and significant orbit changes. Published within a day of the catalog updating, never in real time. Poll with ?since=<ISO 8601 timestamp>, exclusive, and ?limit=1-500; meta.latest_detected_at is the cursor to send back. History is not paginated: only the newest entries in the change log are reachable, so a consumer that stops polling cannot recover the gap.",
     "data": [
+      {
+        "id": "d034e094-2f25-4a29-b473-a32159efa712",
+        "type": "object_added",
+        "noradId": "101553",
+        "title": "New object catalogued: TIANGANG-01 OBJECT C",
+        "detail": "First appeared in the catalog as TIANGANG-01 OBJECT C.",
+        "detectedAt": "2026-12-05T13:33:03.493083+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101553"
+      },
+      {
+        "id": "fd4a82b5-db44-4fac-bdd1-454d585a4202",
+        "type": "orbit_changed",
+        "noradId": "101138",
+        "title": "Orbit changed: NORAD 101138",
+        "detail": "Orbit and period moved from VLEO / 93.7 min to VLEO / 97.0 min.",
+        "detectedAt": "2026-12-04T19:17:16.087473+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101138"
+      },
       {
         "id": "068f51f0-4098-482c-8c74-8cd4f1ca68f3",
         "type": "orbit_changed",
@@ -894,31 +912,13 @@
         "detail": "First appeared in the catalog as STARLINK-40102.",
         "detectedAt": "2026-11-18T14:52:21.687732+00:00",
         "url": "https://www.orbitalwiki.com/satellites/101375"
-      },
-      {
-        "id": "bbb0a646-67d8-4abe-ab14-268f574949d3",
-        "type": "object_added",
-        "noradId": "101376",
-        "title": "New object catalogued: STARLINK-40130",
-        "detail": "First appeared in the catalog as STARLINK-40130.",
-        "detectedAt": "2026-11-18T14:52:21.687732+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101376"
-      },
-      {
-        "id": "f168cf73-d45c-49f2-8fd4-4b5313fbb2b6",
-        "type": "object_added",
-        "noradId": "101377",
-        "title": "New object catalogued: STARLINK-40108",
-        "detail": "First appeared in the catalog as STARLINK-40108.",
-        "detectedAt": "2026-11-18T14:52:21.687732+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101377"
       }
     ],
     "meta": {
       "limit": 100,
       "since": null,
-      "latest_detected_at": "2026-12-04T08:59:30.730737+00:00",
-      "next": "https://www.orbitalwiki.com/api/v1/events?since=2026-12-04T08%3A59%3A30.730737%2B00%3A00",
+      "latest_detected_at": "2026-12-05T13:33:03.493083+00:00",
+      "next": "https://www.orbitalwiki.com/api/v1/events?since=2026-12-05T13%3A33%3A03.493083%2B00%3A00",
       "sources": [
         "celestrak-omm"
       ],
