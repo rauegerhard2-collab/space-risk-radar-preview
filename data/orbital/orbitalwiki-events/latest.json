@@ -1,6 +1,6 @@
 {
-  "dataset_id": "orbitalwiki-events-2026-12-08",
-  "retrieved_at": "2026-12-08T18:33:41+00:00",
+  "dataset_id": "orbitalwiki-events-2026-12-09",
+  "retrieved_at": "2026-12-09T21:07:19+00:00",
   "source": {
     "name": "OrbitalWiki public read-only API",
     "url": "https://www.orbitalwiki.com/api/v1/events",
@@ -9,10 +9,19 @@
   "record_type": "catalogue change events; not conjunction warnings or manoeuvre records",
   "payload": {
     "object": "list",
-    "generated_at": "2026-12-08T18:33:41.627Z",
+    "generated_at": "2026-12-09T21:07:19.990Z",
     "count": 100,
     "note": "New catalogued objects, recorded reentries and significant orbit changes. Published within a day of the catalog updating, never in real time. Poll with ?since=<ISO 8601 timestamp>, exclusive, and ?limit=1-500; meta.latest_detected_at is the cursor to send back. History is not paginated: only the newest entries in the change log are reachable, so a consumer that stops polling cannot recover the gap.",
     "data": [
+      {
+        "id": "c6fa47bf-77a0-4f1b-97bc-e3f7bb8de6e5",
+        "type": "orbit_changed",
+        "noradId": "48597",
+        "title": "Orbit changed: NORAD 48597",
+        "detail": "Orbit and period moved from VLEO / 88.0 min to LEO / 92.0 min.",
+        "detectedAt": "2026-12-09T11:41:04.719815+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/48597"
+      },
       {
         "id": "437446fb-070e-4a19-a247-cd479ab96067",
         "type": "object_added",
@@ -903,22 +912,13 @@
         "detail": "First appeared in the catalog as STARLINK-40109.",
         "detectedAt": "2026-11-18T14:52:21.687732+00:00",
         "url": "https://www.orbitalwiki.com/satellites/101369"
-      },
-      {
-        "id": "bdc6a77e-8595-4edf-9b1c-cb847c77a7bc",
-        "type": "object_added",
-        "noradId": "101370",
-        "title": "New object catalogued: STARLINK-40126",
-        "detail": "First appeared in the catalog as STARLINK-40126.",
-        "detectedAt": "2026-11-18T14:52:21.687732+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101370"
       }
     ],
     "meta": {
       "limit": 100,
       "since": null,
-      "latest_detected_at": "2026-12-05T20:41:42.132712+00:00",
-      "next": "https://www.orbitalwiki.com/api/v1/events?since=2026-12-05T20%3A41%3A42.132712%2B00%3A00",
+      "latest_detected_at": "2026-12-09T11:41:04.719815+00:00",
+      "next": "https://www.orbitalwiki.com/api/v1/events?since=2026-12-09T11%3A41%3A04.719815%2B00%3A00",
       "sources": [
         "celestrak-omm"
       ],
