@@ -1,6 +1,6 @@
 {
-  "dataset_id": "orbitalwiki-events-2026-12-11",
-  "retrieved_at": "2026-12-11T23:36:10+00:00",
+  "dataset_id": "orbitalwiki-events-2026-12-12",
+  "retrieved_at": "2026-12-12T22:16:22+00:00",
   "source": {
     "name": "OrbitalWiki public read-only API",
     "url": "https://www.orbitalwiki.com/api/v1/events",
@@ -9,10 +9,64 @@
   "record_type": "catalogue change events; not conjunction warnings or manoeuvre records",
   "payload": {
     "object": "list",
-    "generated_at": "2026-12-11T23:36:10.175Z",
+    "generated_at": "2026-12-12T22:16:23.089Z",
     "count": 100,
     "note": "New catalogued objects, recorded reentries and significant orbit changes. Published within a day of the catalog updating, never in real time. Poll with ?since=<ISO 8601 timestamp>, exclusive, and ?limit=1-500; meta.latest_detected_at is the cursor to send back. History is not paginated: only the newest entries in the change log are reachable, so a consumer that stops polling cannot recover the gap.",
     "data": [
+      {
+        "id": "0a142c54-f87f-480d-ad84-0aa6f83ed4ee",
+        "type": "object_added",
+        "noradId": "101646",
+        "title": "New object catalogued: 2026-281A",
+        "detail": "First appeared in the catalog as 2026-281A.",
+        "detectedAt": "2026-12-12T09:45:21.929488+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101646"
+      },
+      {
+        "id": "6cc18fcd-ea21-4dc5-93f5-3e9162ea254c",
+        "type": "object_added",
+        "noradId": "101648",
+        "title": "New object catalogued: 2026-281B",
+        "detail": "First appeared in the catalog as 2026-281B.",
+        "detectedAt": "2026-12-12T09:45:21.929488+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101648"
+      },
+      {
+        "id": "7d41c82d-5883-4d3c-8aca-086c02fcd13a",
+        "type": "object_added",
+        "noradId": "101649",
+        "title": "New object catalogued: 2026-281C",
+        "detail": "First appeared in the catalog as 2026-281C.",
+        "detectedAt": "2026-12-12T09:45:21.929488+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101649"
+      },
+      {
+        "id": "979ab89d-7943-4f7b-9729-ab4c812f36cd",
+        "type": "object_added",
+        "noradId": "101650",
+        "title": "New object catalogued: 2026-281D",
+        "detail": "First appeared in the catalog as 2026-281D.",
+        "detectedAt": "2026-12-12T09:45:21.929488+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101650"
+      },
+      {
+        "id": "7fe511ed-0a52-4520-af59-bcb60d8a6731",
+        "type": "orbit_changed",
+        "noradId": "100125",
+        "title": "Orbit changed: NORAD 100125",
+        "detail": "Orbit and period moved from HEO / 1145.8 min to HEO / 1174.5 min.",
+        "detectedAt": "2026-12-12T07:10:18.423732+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/100125"
+      },
+      {
+        "id": "a51f1cfa-2a9d-4dfd-b774-88f288d7fbfd",
+        "type": "object_added",
+        "noradId": "101644",
+        "title": "New object catalogued: GAOFEN-7 02",
+        "detail": "First appeared in the catalog as GAOFEN-7 02.",
+        "detectedAt": "2026-12-12T07:10:18.423732+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101644"
+      },
       {
         "id": "34f72f7c-1891-408e-aee3-f6450463a6f1",
         "type": "object_added",
@@ -858,67 +912,13 @@
         "detail": "First appeared in the catalog as KUIPER-00682.",
         "detectedAt": "2026-11-27T01:20:26.730987+00:00",
         "url": "https://www.orbitalwiki.com/satellites/101465"
-      },
-      {
-        "id": "40ceef9d-df8b-440a-85f6-3bc90613cd73",
-        "type": "object_added",
-        "noradId": "101466",
-        "title": "New object catalogued: KUIPER-00686",
-        "detail": "First appeared in the catalog as KUIPER-00686.",
-        "detectedAt": "2026-11-27T01:20:26.730987+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101466"
-      },
-      {
-        "id": "fd16ff5e-8a7e-4d5e-8b2a-68f056de3ea3",
-        "type": "object_added",
-        "noradId": "101467",
-        "title": "New object catalogued: KUIPER-00688",
-        "detail": "First appeared in the catalog as KUIPER-00688.",
-        "detectedAt": "2026-11-27T01:20:26.730987+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101467"
-      },
-      {
-        "id": "7ef240c4-6632-4ad4-9f16-27241a3bcdb5",
-        "type": "object_added",
-        "noradId": "101468",
-        "title": "New object catalogued: KUIPER-00690",
-        "detail": "First appeared in the catalog as KUIPER-00690.",
-        "detectedAt": "2026-11-27T01:20:26.730987+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101468"
-      },
-      {
-        "id": "a5c43130-d916-4d9e-8608-ed8f68f0e3f3",
-        "type": "object_added",
-        "noradId": "101469",
-        "title": "New object catalogued: KUIPER-00691",
-        "detail": "First appeared in the catalog as KUIPER-00691.",
-        "detectedAt": "2026-11-27T01:20:26.730987+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101469"
-      },
-      {
-        "id": "33eaaddc-a4c9-471c-948f-3a9cb534c0f2",
-        "type": "object_added",
-        "noradId": "101470",
-        "title": "New object catalogued: KUIPER-00692",
-        "detail": "First appeared in the catalog as KUIPER-00692.",
-        "detectedAt": "2026-11-27T01:20:26.730987+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101470"
-      },
-      {
-        "id": "b82d3e99-7003-4b61-8f7d-fcf5a65c2457",
-        "type": "object_added",
-        "noradId": "101471",
-        "title": "New object catalogued: KUIPER-00693",
-        "detail": "First appeared in the catalog as KUIPER-00693.",
-        "detectedAt": "2026-11-27T01:20:26.730987+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101471"
       }
     ],
     "meta": {
       "limit": 100,
       "since": null,
-      "latest_detected_at": "2026-12-11T10:28:32.205051+00:00",
-      "next": "https://www.orbitalwiki.com/api/v1/events?since=2026-12-11T10%3A28%3A32.205051%2B00%3A00",
+      "latest_detected_at": "2026-12-12T09:45:21.929488+00:00",
+      "next": "https://www.orbitalwiki.com/api/v1/events?since=2026-12-12T09%3A45%3A21.929488%2B00%3A00",
       "sources": [
         "celestrak-omm"
       ],
