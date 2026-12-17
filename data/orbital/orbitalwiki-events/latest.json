@@ -1,6 +1,6 @@
 {
-  "dataset_id": "orbitalwiki-events-2026-12-16",
-  "retrieved_at": "2026-12-16T17:18:39+00:00",
+  "dataset_id": "orbitalwiki-events-2026-12-17",
+  "retrieved_at": "2026-12-17T13:11:21+00:00",
   "source": {
     "name": "OrbitalWiki public read-only API",
     "url": "https://www.orbitalwiki.com/api/v1/events",
@@ -9,10 +9,37 @@
   "record_type": "catalogue change events; not conjunction warnings or manoeuvre records",
   "payload": {
     "object": "list",
-    "generated_at": "2026-12-16T17:18:39.741Z",
+    "generated_at": "2026-12-17T13:11:21.697Z",
     "count": 100,
     "note": "New catalogued objects, recorded reentries and significant orbit changes. Published within a day of the catalog updating, never in real time. Poll with ?since=<ISO 8601 timestamp>, exclusive, and ?limit=1-500; meta.latest_detected_at is the cursor to send back. History is not paginated: only the newest entries in the change log are reachable, so a consumer that stops polling cannot recover the gap.",
     "data": [
+      {
+        "id": "cf67e921-119e-4a60-9992-e624aea275e2",
+        "type": "object_added",
+        "noradId": "101689",
+        "title": "New object catalogued: 2026-286A",
+        "detail": "First appeared in the catalog as 2026-286A.",
+        "detectedAt": "2026-12-17T06:06:43.036179+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101689"
+      },
+      {
+        "id": "800153f6-4d06-4bf0-b737-9944d4d87e47",
+        "type": "object_added",
+        "noradId": "101690",
+        "title": "New object catalogued: 2026-286B",
+        "detail": "First appeared in the catalog as 2026-286B.",
+        "detectedAt": "2026-12-17T06:06:43.036179+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101690"
+      },
+      {
+        "id": "834c38d0-15d5-4704-a1cf-7cc5d36eefed",
+        "type": "orbit_changed",
+        "noradId": "41469",
+        "title": "Orbit changed: NORAD 41469",
+        "detail": "Orbit and period moved from GEO / 1436.0 min to GEO / 1475.3 min.",
+        "detectedAt": "2026-12-16T23:10:09.300514+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/41469"
+      },
       {
         "id": "ff4ff549-fd47-4df7-bf97-113702cc6713",
         "type": "orbit_changed",
@@ -885,40 +912,13 @@
         "detail": "First appeared in the catalog as 2026-270B.",
         "detectedAt": "2026-12-01T08:13:04.684401+00:00",
         "url": "https://www.orbitalwiki.com/satellites/101523"
-      },
-      {
-        "id": "bf3d6ef5-da77-4704-8b1c-727492a2056d",
-        "type": "object_added",
-        "noradId": "101524",
-        "title": "New object catalogued: 2026-270C",
-        "detail": "First appeared in the catalog as 2026-270C.",
-        "detectedAt": "2026-12-01T08:13:04.684401+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101524"
-      },
-      {
-        "id": "ccb65a87-433e-4943-a6a5-72082107ee3b",
-        "type": "object_added",
-        "noradId": "101525",
-        "title": "New object catalogued: 2026-270D",
-        "detail": "First appeared in the catalog as 2026-270D.",
-        "detectedAt": "2026-12-01T08:13:04.684401+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101525"
-      },
-      {
-        "id": "7c3f3423-2702-4af1-ad0f-1ecce27c361d",
-        "type": "object_added",
-        "noradId": "101527",
-        "title": "New object catalogued: CYGNUS NG-25",
-        "detail": "First appeared in the catalog as CYGNUS NG-25.",
-        "detectedAt": "2026-12-01T08:13:04.684401+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101527"
       }
     ],
     "meta": {
       "limit": 100,
       "since": null,
-      "latest_detected_at": "2026-12-16T03:49:58.54433+00:00",
-      "next": "https://www.orbitalwiki.com/api/v1/events?since=2026-12-16T03%3A49%3A58.54433%2B00%3A00",
+      "latest_detected_at": "2026-12-17T06:06:43.036179+00:00",
+      "next": "https://www.orbitalwiki.com/api/v1/events?since=2026-12-17T06%3A06%3A43.036179%2B00%3A00",
       "sources": [
         "celestrak-omm"
       ],
