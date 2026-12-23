@@ -1,6 +1,6 @@
 {
-  "dataset_id": "orbitalwiki-events-2026-12-22",
-  "retrieved_at": "2026-12-22T14:08:19+00:00",
+  "dataset_id": "orbitalwiki-events-2026-12-23",
+  "retrieved_at": "2026-12-23T13:53:42+00:00",
   "source": {
     "name": "OrbitalWiki public read-only API",
     "url": "https://www.orbitalwiki.com/api/v1/events",
@@ -9,10 +9,28 @@
   "record_type": "catalogue change events; not conjunction warnings or manoeuvre records",
   "payload": {
     "object": "list",
-    "generated_at": "2026-12-22T14:08:20.589Z",
+    "generated_at": "2026-12-23T13:53:43.460Z",
     "count": 100,
     "note": "New catalogued objects, recorded reentries and significant orbit changes. Published within a day of the catalog updating, never in real time. Poll with ?since=<ISO 8601 timestamp>, exclusive, and ?limit=1-500; meta.latest_detected_at is the cursor to send back. History is not paginated: only the newest entries in the change log are reachable, so a consumer that stops polling cannot recover the gap.",
     "data": [
+      {
+        "id": "65857bed-e344-4742-a3b3-dec804e075a7",
+        "type": "object_added",
+        "noradId": "101751",
+        "title": "New object catalogued: CENTISPACE-1 GROUP 07 OBJECT A",
+        "detail": "First appeared in the catalog as CENTISPACE-1 GROUP 07 OBJECT A.",
+        "detectedAt": "2026-12-23T00:36:37.389503+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101751"
+      },
+      {
+        "id": "2ebf71f7-5dc7-4d26-bd98-0b86d237d181",
+        "type": "object_added",
+        "noradId": "101752",
+        "title": "New object catalogued: CENTISPACE-1 GROUP 07 OBJECT B",
+        "detail": "First appeared in the catalog as CENTISPACE-1 GROUP 07 OBJECT B.",
+        "detectedAt": "2026-12-23T00:36:37.389503+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/101752"
+      },
       {
         "id": "8781f95c-1c08-4e2c-9f23-dcbc0fceec2b",
         "type": "orbit_changed",
@@ -894,31 +912,13 @@
         "detail": "Orbit and period moved from LEO / 96.5 min to VLEO / 93.7 min.",
         "detectedAt": "2026-12-04T08:59:30.730737+00:00",
         "url": "https://www.orbitalwiki.com/satellites/101138"
-      },
-      {
-        "id": "8c242d3a-b67f-4de2-a79f-3eeaf4fca223",
-        "type": "object_added",
-        "noradId": "101555",
-        "title": "New object catalogued: ISS OBJECT YR",
-        "detail": "First appeared in the catalog as ISS OBJECT YR.",
-        "detectedAt": "2026-12-04T08:59:30.730737+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101555"
-      },
-      {
-        "id": "1fba3ce7-e35d-4413-a5c0-1d36352ab27a",
-        "type": "object_added",
-        "noradId": "101556",
-        "title": "New object catalogued: ISS OBJECT YS",
-        "detail": "First appeared in the catalog as ISS OBJECT YS.",
-        "detectedAt": "2026-12-04T08:59:30.730737+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101556"
       }
     ],
     "meta": {
       "limit": 100,
       "since": null,
-      "latest_detected_at": "2026-12-22T09:15:00.165981+00:00",
-      "next": "https://www.orbitalwiki.com/api/v1/events?since=2026-12-22T09%3A15%3A00.165981%2B00%3A00",
+      "latest_detected_at": "2026-12-23T00:36:37.389503+00:00",
+      "next": "https://www.orbitalwiki.com/api/v1/events?since=2026-12-23T00%3A36%3A37.389503%2B00%3A00",
       "sources": [
         "celestrak-omm"
       ],
