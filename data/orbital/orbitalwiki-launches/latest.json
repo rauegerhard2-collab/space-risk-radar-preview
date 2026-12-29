@@ -1,6 +1,6 @@
 {
-  "dataset_id": "orbitalwiki-launches-2026-12-28",
-  "retrieved_at": "2026-12-28T16:45:50+00:00",
+  "dataset_id": "orbitalwiki-launches-2026-12-29",
+  "retrieved_at": "2026-12-29T15:04:51+00:00",
   "source": {
     "name": "OrbitalWiki public read-only API",
     "url": "https://www.orbitalwiki.com/api/v1/launches",
@@ -9,11 +9,29 @@
   "record_type": "launch catalogue metadata; not orbital ephemerides",
   "payload": {
     "object": "list",
-    "generated_at": "2026-12-28T16:45:51.176Z",
-    "count": 2042,
-    "newest_launch_date": "2026-12-26",
+    "generated_at": "2026-12-29T15:04:52.864Z",
+    "count": 2045,
+    "newest_launch_date": "2026-12-28",
     "note": "Launches derived from the COSPAR international designator prefix shared by their objects. Vehicle and launch site are not carried, because this catalog does not hold them.",
     "data": [
+      {
+        "launch_id": "2026-300",
+        "object_count": 6,
+        "earliest_launch_date": "2026-12-28",
+        "url": "https://www.orbitalwiki.com/launches/2026-300"
+      },
+      {
+        "launch_id": "2026-299",
+        "object_count": 1,
+        "earliest_launch_date": "2026-12-27",
+        "url": "https://www.orbitalwiki.com/launches/2026-299"
+      },
+      {
+        "launch_id": "2026-298",
+        "object_count": 12,
+        "earliest_launch_date": "2026-12-27",
+        "url": "https://www.orbitalwiki.com/launches/2026-298"
+      },
       {
         "launch_id": "2026-296",
         "object_count": 6,
