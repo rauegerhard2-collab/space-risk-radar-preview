@@ -1,6 +1,6 @@
 {
-  "dataset_id": "orbitalwiki-events-2027-01-01",
-  "retrieved_at": "2027-01-01T15:00:33+00:00",
+  "dataset_id": "orbitalwiki-events-2027-01-02",
+  "retrieved_at": "2027-01-02T13:47:28+00:00",
   "source": {
     "name": "OrbitalWiki public read-only API",
     "url": "https://www.orbitalwiki.com/api/v1/events",
@@ -9,10 +9,19 @@
   "record_type": "catalogue change events; not conjunction warnings or manoeuvre records",
   "payload": {
     "object": "list",
-    "generated_at": "2027-01-01T15:00:35.149Z",
+    "generated_at": "2027-01-02T13:47:29.150Z",
     "count": 100,
     "note": "New catalogued objects, recorded reentries and significant orbit changes. Published within a day of the catalog updating, never in real time. Poll with ?since=<ISO 8601 timestamp>, exclusive, and ?limit=1-500; meta.latest_detected_at is the cursor to send back. History is not paginated: only the newest entries in the change log are reachable, so a consumer that stops polling cannot recover the gap.",
     "data": [
+      {
+        "id": "2a752f91-5f29-4e16-8a8a-c8d794fc1619",
+        "type": "orbit_changed",
+        "noradId": "59500",
+        "title": "Orbit changed: NORAD 59500",
+        "detail": "Orbit and period moved from VLEO / 89.0 min to VLEO / 91.5 min.",
+        "detectedAt": "2027-01-02T11:39:30.629377+00:00",
+        "url": "https://www.orbitalwiki.com/satellites/59500"
+      },
       {
         "id": "777fcd0e-c544-4274-ba93-7277bde54fe6",
         "type": "object_added",
@@ -903,22 +912,13 @@
         "detail": "First appeared in the catalog as KUIPER-00794.",
         "detectedAt": "2026-12-23T14:01:20.563199+00:00",
         "url": "https://www.orbitalwiki.com/satellites/101729"
-      },
-      {
-        "id": "5bd748b4-f4d8-4181-9c1e-58010a6ce995",
-        "type": "object_added",
-        "noradId": "101730",
-        "title": "New object catalogued: KUIPER-00795",
-        "detail": "First appeared in the catalog as KUIPER-00795.",
-        "detectedAt": "2026-12-23T14:01:20.563199+00:00",
-        "url": "https://www.orbitalwiki.com/satellites/101730"
       }
     ],
     "meta": {
       "limit": 100,
       "since": null,
-      "latest_detected_at": "2026-12-31T21:00:37.488394+00:00",
-      "next": "https://www.orbitalwiki.com/api/v1/events?since=2026-12-31T21%3A00%3A37.488394%2B00%3A00",
+      "latest_detected_at": "2027-01-02T11:39:30.629377+00:00",
+      "next": "https://www.orbitalwiki.com/api/v1/events?since=2027-01-02T11%3A39%3A30.629377%2B00%3A00",
       "sources": [
         "celestrak-omm"
       ],
